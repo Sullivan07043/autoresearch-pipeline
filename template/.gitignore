@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+/data
+runs/
+checkpoints/
